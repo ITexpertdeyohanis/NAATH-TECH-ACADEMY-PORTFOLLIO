@@ -2,7 +2,7 @@
 
 Official portfolio and online learning hub for **Naath Tech Academy** (also branded as **Naath Tech With Nhial**) — empowering learners in Gambella, Ethiopia and beyond with practical, accessible technology education.
 
-🌐 **Live Website:** [https://itexpertdeyohanis.github.io/NAATH-TECH-ACADEMY-PORTFOLIO/](https://itexpertdeyohanis.github.io/NAATH-TECH-ACADEMY-PORTFOLIO/)
+🌐 **Live Website:** https://itexpertdeyohanis.github.io/NAATH-TECH-ACADEMY-PORTFOLLIO/
 
 ---
 
