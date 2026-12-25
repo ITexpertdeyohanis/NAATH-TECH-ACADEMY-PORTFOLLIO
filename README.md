@@ -1,9 +1,12 @@
-# Naath Tech Academy (Naath Tech With Nhial)
+# Naath Tech Academy Portfolio
 
-Empowering learners with practical, accessible technology education—from computer fundamentals to programming, cybersecurity, and AI.
+Official portfolio and online learning hub for **Naath Tech Academy** (also branded as **Naath Tech With Nhial**) — empowering learners in Gambella, Ethiopia and beyond with practical, accessible technology education.
+
+🌐 **Live Website:** [https://itexpertdeyohanis.github.io/NAATH-TECH-ACADEMY-PORTFOLIO/](https://itexpertdeyohanis.github.io/NAATH-TECH-ACADEMY-PORTFOLIO/)
+
 ---
 
-## 📚 Courses & Topics Covered
+## 📚 Programs & Focus Areas
 - Basic Computer Skills & Microsoft Office (Word, Excel, PowerPoint)
 - Web Development (HTML, CSS, JavaScript)
 - Python Programming
@@ -14,8 +17,8 @@ Empowering learners with practical, accessible technology education—from compu
 
 ---
 
-## 🎓 About the Academy
-**Naath Tech Academy** is an online technology learning hub based in Gambella, Ethiopia, led by **Nhial Gach Tut (Yohanis Nhial)**. The academy delivers structured lessons, hands-on guides, and official certificates in partnership with **IT TECH CENTRE**.
+## 🎓 About
+Led by **Nhial Gach Tut (Yohanis Nhial)**, an IT expert and technology educator based in Gambella, Ethiopia. In partnership with **IT TECH CENTRE**, the academy delivers structured online training, beginner-friendly guides, and official certificates.
 
 ---
 
